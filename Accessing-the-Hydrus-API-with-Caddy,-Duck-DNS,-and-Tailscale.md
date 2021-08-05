@@ -1,6 +1,6 @@
 This guide will show you how to setup the Hydrus API to be served through Caddy with valid HTTPS and remote access through Tailscale for use with Hydrus Web. It is mostly for Windows at the moment.
 
-## Setting up Hydrus
+## Set up the Hydrus API
 
 Enable the Client API service in "manage services", it should look like this:
 
