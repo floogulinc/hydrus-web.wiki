@@ -14,7 +14,7 @@ Next go to client API tab in "review services" and create an access key with all
 
 **Note**: this step is optional. If you don't want to use Caddy use your machine's local IP address in the next steps instead of the address from Tailscale.
 
-Sign up for a [Tailscale](https://tailscale.com/) account if you don't already have one. [Download](https://tailscale.com/download) the client, install it, and sign in to Tailscale. Your machine will now have a special Tailscale IP that you will be able to see in the web dashboard or in the taskbar Tailscale menu. Note this IP for later.
+Sign up for a [Tailscale](https://tailscale.com/) account if you don't already have one. [Download](https://tailscale.com/download) the client, install it, and sign in to Tailscale. Your machine will now have a special Tailscale IP (of the format `100.x.y.z`) that you will be able to see in the web dashboard or in the taskbar Tailscale menu. Note this IP for later.
 
 You will also want to install Tailscale on the other devices you want to access Hydrus with.
 
