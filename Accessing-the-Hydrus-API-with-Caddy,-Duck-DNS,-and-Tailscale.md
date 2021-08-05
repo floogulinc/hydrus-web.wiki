@@ -56,6 +56,10 @@ If you want to use an environment variable for your Duck DNS API token, replace 
 
 Now open the Windows Services viewer (`services.msc`) and start the Caddy service. If everything worked you should be able to go to your Duck DNS subdomain in the browser and see the default Hydrus API message. 
 
-Put your Duck DNS subdomain, eg `https://YOUR_SUBDOMAIN.duckdns.org`, into the "Hydrus API URL" field in the Hydrus Web settings and the access key you created for the API in the "Hydrus API Key" field. These settings should work on any device connected to your Tailscale network (or local network if not using Tailscale).
+Put your Duck DNS subdomain, eg `https://YOUR_SUBDOMAIN.duckdns.org`, into the "Hydrus API URL" field in the Hydrus Web settings and the access key you created for the API in the "Hydrus API Key" field. These settings should work on any device connected to your Tailscale network (or local network if not using Tailscale). 
+
+Hit the "Test API" button and if everything is working you should see something like this:
+![image](https://user-images.githubusercontent.com/1300395/128433408-99aa2b36-fe41-4384-9cac-914e68a3ef90.png)
+
 
 
