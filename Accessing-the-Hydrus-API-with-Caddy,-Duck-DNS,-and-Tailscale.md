@@ -26,7 +26,7 @@ Note the API token displayed on the page for later.
 
 ## Installing Caddy
 
-Download a build of Caddy with the `caddy-dns/duckdns` plugin. For Windows amd64, [click here](https://caddyserver.com/api/download?os=windows&arch=amd64).
+Download a build of Caddy with the `caddy-dns/duckdns` plugin. For Windows amd64, [click here](https://caddyserver.com/api/download?os=windows&arch=amd64&p=github.com%2Fcaddy-dns%2Fduckdns).
 
 This will give you a file called `caddy_windows_amd64_custom.exe`. Make a new folder `C:\caddy` for example and put that exe in it. Rename the exe to `caddy.exe`.
 
