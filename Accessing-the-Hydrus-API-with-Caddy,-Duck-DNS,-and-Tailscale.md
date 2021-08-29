@@ -32,7 +32,7 @@ This will give you a file called `caddy_windows_amd64_custom.exe`. Make a new fo
 
 ### Setting Caddy to run as a service
 
-Follow [these instructions](https://caddyserver.com/docs/install#windows-service) to set Caddy to run as a service.
+Follow [these instructions](https://caddyserver.com/docs/running#windows-service) to set Caddy to run as a service.
 
 At the step where you install the service, you will want to open a PowerShell window in the Caddy directory and run `.\caddy-service.exe install`. The service will be stopped at first, we will start it after configuring Caddy. Don't run `caddy reload` at this point.
 
