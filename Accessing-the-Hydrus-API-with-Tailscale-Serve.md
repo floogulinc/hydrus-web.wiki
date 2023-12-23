@@ -27,22 +27,17 @@ Then, follow the steps [here](https://tailscale.com/kb/1153/enabling-https/#conf
 In a terminal, run 
 
 ```
-tailscale serve https / http://localhost:45869
+tailscale serve --bg http://localhost:45869
 ```
 
 Alternatively if you want to serve the Hydrus API on a subpath so you can run serve other things through Tailscale, you can provide a path for example:
 ```
-tailscale serve https /hydrus-api/ http://localhost:45869
+tailscale serve --bg --set-path /hydrus-api/ http://localhost:45869
 ```
 
 Documentation for `tailscale serve` can be found [here](https://tailscale.com/kb/1242/tailscale-serve/).
 
-After running one of those commands, run
-```
-tailscale serve status
-```
-
-to check that it is running. You should be able to open this address in a browser and see the Hydrus API splash screen.
+After running one of those commands you it will tell you the address your Hydrus API is being served at. You should be able to open this address in a browser and see the Hydrus API splash screen.
 
 For example the response may look like:
 ```
@@ -50,7 +45,7 @@ https://example-pc.taile7fb.ts.net (tailnet only)
 |-- /hydrus-api/ proxy http://127.0.0.1:45869
 ```
 
-In this example my Hydrus API will be served at `https://example-pc.taile7fb.ts.net/hydrus-api/`. Remember this address for the next step.
+In this example my Hydrus API will be served at `https://example-pc.taile7fb.ts.net/hydrus-api/`. Remember this address for the next step. You can see this information again by running `tailscale status`.
 
 ## Setting up Hydrus Web
 
