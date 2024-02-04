@@ -20,7 +20,7 @@ You will also want to install Tailscale on the other devices you want to access 
 
 Magic DNS should already be enabled but if not [enable it](https://tailscale.com/kb/1081/magicdns/#enabling-magicdns).
 
-Then, follow the steps [here](https://tailscale.com/kb/1153/enabling-https/#configure-https) to enable HTTPS support.
+Then, follow steps 1-4 [here](https://tailscale.com/kb/1153/enabling-https/#configure-https) to enable HTTPS support.
 
 ## Serve the Hydrus API with Tailscale
 
