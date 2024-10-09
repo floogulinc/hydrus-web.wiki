@@ -8,7 +8,7 @@ Enable the Client API service in "manage services", it should look like this:
 
 Ensure "run the client api?" and "support CORS headers" are checked while "use https" is unchecked. Note the port selected here for later.
 
-Next go to client API tab in "review services" and create an access key with all permissions. Record the access key for later.
+Next go to client API tab in "review services" and create an access key with "permits everything" checked. Record the access key for later.
 
 ## Install Tailscale
 
@@ -51,4 +51,4 @@ In this example my Hydrus API will be served at `https://example-pc.taile7fb.ts.
 
 Finally open https://hydrus.app/, https://dev.hydrus.app/, or your self-hosted Hydrus Web on the device you want to connect to and in the settings enter the address from the last step and the access key from the beginning. Hit the "Test API" button and if everything is working you should see something like this:
 
-![chrome_Mwes9swj8n](https://user-images.githubusercontent.com/1300395/235986076-5b93463b-7e40-45e3-879b-c955ec588f51.png)
+![chrome_OiuweKA0Aj](https://github.com/user-attachments/assets/01f880d2-f3c7-4a49-92de-dd4c6162d4db)
